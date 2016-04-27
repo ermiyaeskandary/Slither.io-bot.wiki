@@ -4,5 +4,7 @@ On other browsers, use the [GreaseMonkey](https://addons.mozilla.org/en-GB/firef
 
 Once installed, click on [this](https://github.com/ErmiyaEskandary/slither.io-bot/raw/master/bot.user.js), and choose **Install**.
 
-Go to [slither.io](http://slither.io/), and bot should run!
+Go to [slither.io](http://slither.io/), and the bot should run!
+
+For controls, refer to [here.](https://github.com/ErmiyaEskandary/Slither.io-bot/wiki/Usage)
 
