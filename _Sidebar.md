@@ -1,7 +1,9 @@
 #Slither.io Bot
 ##Suggested Reading:
-- [Installation](https://github.com/ErmiyaEskandary/Slither.io-bot/wiki/Installation)
+- [Bot Installation](https://github.com/ErmiyaEskandary/Slither.io-bot/wiki/Installation)
 - [Usage/Controls](https://github.com/ErmiyaEskandary/Slither.io-bot/wiki/Usage)
+- [How to Report a Bug](https://github.com/ErmiyaEskandary/Slither.io-bot/wiki/Bug-reporting)
+- [How to Suggest a Feature]()
 
 ##For Contributors:
 - [How to label Issues](https://github.com/ErmiyaEskandary/Slither.io-bot/wiki/Issues:-Label-requirements)
