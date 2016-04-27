@@ -2,7 +2,7 @@
 
 So, you have a suggestion that you think will improve the bot, huh?
 
-Fantastic. Follow these steps:
+*Fantastic.* Follow these steps:
 
 1. Check if it's been suggested already. 
 
