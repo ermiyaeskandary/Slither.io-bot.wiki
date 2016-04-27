@@ -8,7 +8,7 @@
 2. No duplicates found? Good, now make your issue report by [clicking here.](https://github.com/ErmiyaEskandary/Slither.io-bot/issues/new)
 
     When making your report, be sure to mention:
-    - Title: Start with `[Bug]`
+     - Title: Start with `[Bug]`
      - Title: Short description of what the issue is. (Clearer the better.)
      - Your browser. (Firefox, Google Chrome, etc.)
      - What version of the bot you are using. (Can be found at the top of the bot's code in Tamper/Greasemonkey.)
