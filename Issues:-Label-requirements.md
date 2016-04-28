@@ -8,4 +8,4 @@ Enhancement | A change that will optimize or improve current code/methods.
 Duplicate | An issue on the same topic already exists, usually results in closing.
 Bug | Reporting a typo or undesired behavior of the bot. Such as a button that does nothing.
 invalid | "This issue is not worth the text it is typed on."
-Question or Discussion | Addressed to the community, and to be closed by the creator once a conclusion is made.
+Discussion | Addressed to the community, and to be closed by the creator once a conclusion is made.
