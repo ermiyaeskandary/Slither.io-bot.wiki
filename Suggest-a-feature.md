@@ -13,7 +13,7 @@ So, you have a suggestion that you think will improve the bot, huh?
 2. If your idea seems new, then feel free to share it by [clicking here.](https://github.com/ErmiyaEskandary/Slither.io-bot/issues/new)
    
     Be sure to include in your report:
-    - Title: Start your title with `[Suggestion]`
+    - Title: Start your title with `[Suggestion]` (Helps with labeling)
     - Title: A clear, short description of what you suggest. You can always go into detail in the description
     - Information about your suggestion. (Does not need to be technical.)
     - Why you think this would improve the bot if added.
