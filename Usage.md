@@ -7,4 +7,6 @@ I | Automatic Respawning
 **O** | **Mobile rendering - Try this if you experience lag**
 P | Hunt prey - Moving food
 D | Defense mode - bot turns around in a circle
+C | Enemy avoidance / Collision prevention
+Z | Reset zoom
 Mouse wheel | Zoom in/out
