@@ -1,4 +1,5 @@
 Use https://waffle.io/ErmiyaEskandary/Slither.io-bot for Issue management
+
 Label | Meaning
 ---|---
 Work in progress | People are assigned to this feature/issue and are at work.
