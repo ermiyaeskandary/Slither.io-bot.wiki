@@ -6,5 +6,5 @@ Y | Visual debugging
 I | Automatic Respawning
 **O** | **Mobile rendering - Try this if you experience lag**
 P | Hunt prey - Moving food
-D | Defense mode - bot turns around in a perfect circle
+D | Defense mode - bot turns around in a circle
 Mouse wheel | Zoom in/out
