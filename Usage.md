@@ -9,4 +9,5 @@ P | Hunt prey - Moving food
 D | Defense mode - bot turns around in a circle
 C | Enemy avoidance / Collision prevention
 Z | Reset zoom
+Q | Quit to menu
 Mouse wheel | Zoom in/out
