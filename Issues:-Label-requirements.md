@@ -11,3 +11,4 @@ Duplicate | An issue on the same topic already exists, usually results in closin
 Bug | Reporting a typo or undesired behavior of the bot. Such as a button that does nothing.
 Invalid | "This issue is not worth the text it is typed on."
 Discussion | Addressed to the community, and to be closed by the creator once a conclusion is made.
+Confirmed | It has been confirmed that the bug exists by an developer.
