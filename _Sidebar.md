@@ -6,4 +6,4 @@
 - [How to Suggest a Feature](https://github.com/ErmiyaEskandary/Slither.io-bot/wiki/Suggest-a-feature)
 
 ##For Contributors:
-- [How to label Issues](https://github.com/ErmiyaEskandary/Slither.io-bot/wiki/Issues:-Label-requirements)
+- [Documentation](http://slitherio-bot.readthedocs.io/en/latest/?badge=latest)
