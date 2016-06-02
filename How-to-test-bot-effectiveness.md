@@ -1,1 +1,1 @@
-TODO
+>The bot can be run with very minimal graphics by commenting out original_redraw() from the loop and turning off visual debugging. Although nothing will draw in the browser now other than overlay the bot plays fine.
