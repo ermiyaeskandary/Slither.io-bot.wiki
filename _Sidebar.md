@@ -7,4 +7,4 @@
 
 ##For Contributors:
 - [Documentation](http://slitherio-bot.readthedocs.io/en/latest/?badge=latest)
-- [How to Test Bot Effectiveness](https://github.com/ErmiyaEskandary/Slither.io-bot/wiki/How-to-test-bot-effectiveness)
+- [How to Test Bot Effectiveness](https://github.com/ErmiyaEskandary/Slither.io-bot/blob/master/DEVELOPER.md)
